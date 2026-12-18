@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monisha BK — Information Science and Engineering student, Python and C learner, and aspiring technology professional.">
+  <meta name="author" content="Monisha BK">
+  <meta name="theme-color" content="#111827">
+  <title>Monisha BK | Professional Portfolio</title>
+  <style>
+    :root { --ink:#172033; --muted:#526078; --line:#e4e8f0; --accent:#6558d3; --paper:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); font:16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background:#f5f6fb; }
+    a { color:inherit; }
+    .hero { color:#fff; background:linear-gradient(125deg,#10172f 0%,#34318a 52%,#7654bd 100%); padding:76px 22px 68px; }
+    .wrap { width:min(100% - 40px, 1000px); margin:auto; }
+    .eyebrow { color:#d8d5ff; font-size:.78rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:12px 0 8px; font-size:clamp(2.6rem,7vw,4.7rem); line-height:1.05; letter-spacing:-.045em; }
+    .headline { max-width:760px; color:#ecebff; font-size:clamp(1.05rem,2.5vw,1.35rem); }
+    .intro { max-width:720px; color:#e2e5f5; margin:22px 0 28px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; }
+    .button { display:inline-block; padding:11px 17px; border-radius:9px; text-decoration:none; font-weight:700; border:1px solid #ffffff80; }
+    .button.primary { background:#fff; color:#28245f; border-color:#fff; }
+    nav { background:#fff; border-bottom:1px solid var(--line); }
+    nav .wrap { display:flex; gap:24px; flex-wrap:wrap; padding:13px 0; }
+    nav a { color:#3d4960; font-size:.92rem; font-weight:650; text-decoration:none; }
+    main { padding:34px 0 70px; }
+    section { background:var(--paper); border:1px solid var(--line); border-radius:15px; padding:26px 30px; margin:0 0 18px; box-shadow:0 8px 28px #19264a08; }
+    h2 { margin:0 0 15px; font-size:1.2rem; letter-spacing:.01em; }
+    h3 { margin:0 0 4px; font-size:1.03rem; }
+    p { margin:8px 0; }
+    .muted { color:var(--muted); }
+    .item + .item { border-top:1px solid var(--line); margin-top:18px; padding-top:18px; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .tag { background:#f0efff; color:#433a9a; border:1px solid #e2dfff; border-radius:999px; padding:5px 11px; font-size:.88rem; }
+    .meta { color:var(--muted); font-size:.92rem; }
+    footer { text-align:center; color:#657087; padding:24px 16px 36px; font-size:.9rem; }
+    @media (max-width:600px) { .hero { padding:56px 0 48px; } section { padding:22px 19px; } nav .wrap { gap:15px; } }
+    @media print {
+      body { background:#fff; font-size:10.5pt; }
+      .hero { background:#fff !important; color:#111 !important; padding:20px 0; }
+      .hero * { color:#111 !important; }
+      nav,.actions { display:none; }
+      main { padding:10px 0; }
+      section { box-shadow:none; border:0; border-top:1px solid #bbb; border-radius:0; padding:14px 0; margin:0; break-inside:avoid; }
+      a { text-decoration:none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Professional portfolio</div>
+      <h1>Monisha BK</h1>
+      <div class="headline">Information Science &amp; Engineering Student | Python &amp; C Learner | Exploring AI &amp; Technology</div>
+      <p class="intro">An Information Science and Engineering student building a foundation in programming and exploring how technology can be applied to practical, real-world challenges. Interested in continuous learning, innovation and public service.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects">Explore projects</a>
+        <a class="button" href="https://www.linkedin.com/in/monisha-bk-881710397" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+      </div>
+    </div>
+  </header>
+  <nav aria-label="Main navigation">
+    <div class="wrap">
+      <a href="#summary">Summary</a><a href="#education">Education</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <main class="wrap">
+    <section id="summary">
+      <h2>Professional Summary</h2>
+      <p>Information Science and Engineering student at BGS College of Engineering, Bengaluru, with an emerging foundation in Python and C programming. Exploring artificial intelligence and technology through hands-on learning and collaborative project work. Participated in the ZeroOne Hackathon with a prototype focused on webcam-based hand rehabilitation practice support. Completed an Infosys Springboard certification in programming fundamentals, command-line interface and operating system commands.</p>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <h3>BGS College of Engineering</h3>
+        <div class="meta">Information Science and Engineering · Bengaluru, India</div>
+        <p class="muted">Graduation year, expected completion date and academic details can be added once confirmed.</p>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="tags">
+        <span class="tag">Python — Learning</span><span class="tag">C — Learning</span>
+        <span class="tag">Computer Vision — Project exposure</span><span class="tag">MediaPipe — Project exposure</span>
+        <span class="tag">Operating System Fundamentals</span><span class="tag">Command Line Interface</span>
+      </div>
+      <p class="muted">Skill levels are intentionally described conservatively based on the information provided.</p>
+    </section>
+    <section id="projects">
+      <h2>Projects &amp; Experience</h2>
+      <div class="item">
+        <h3>RehabSense — Webcam-Based Hand Rehabilitation Practice Support Platform</h3>
+        <div class="meta">ZeroOne Hackathon · Prototype presentation · BGSCET Information Science and Engineering Department</div>
+        <p>Collaborated on a prototype concept exploring how webcam-based hand gesture recognition and computer vision can support people practising prescribed hand rehabilitation exercises at home.</p>
+        <ul>
+          <li>Explored real-time hand tracking using MediaPipe and its 21 hand landmarks.</li>
+          <li>Designed concepts for repetition counting and movement-range monitoring for selected exercises.</li>
+          <li>Proposed visual guidance and audio cues to support exercise practice.</li>
+          <li>Considered on-device browser processing as a privacy-focused approach to camera-frame handling.</li>
+          <li>Outlined exercise-history tracking and downloadable progress reports.</li>
+        </ul>
+        <p><a href="https://lnkd.in/grTA-QQW" target="_blank" rel="noopener noreferrer">Project link shared on LinkedIn</a></p>
+      </div>
+    </section>
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="item">
+        <h3>Programming Fundamentals: Command Line Interface &amp; Operating System Commands</h3>
+        <div class="meta">Infosys Springboard · Completed</div>
+        <p>Covered operating system fundamentals, command-line interface concepts and essential operating system commands.</p>
+      </div>
+    </section>
+    <section id="additional">
+      <h2>Professional Interests</h2>
+      <p>Artificial intelligence, emerging technologies, practical software projects, continuous technical learning and government/public-service career opportunities.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact &amp; Profiles</h2>
+      <p><strong>Location:</strong> India</p>
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/monisha-bk-881710397" target="_blank" rel="noopener noreferrer">linkedin.com/in/monisha-bk-881710397</a></p>
+      <p><strong>GitHub project:</strong> <a href="https://lnkd.in/grTA-QQW" target="_blank" rel="noopener noreferrer">RehabSense project link</a></p>
+      <p class="muted">Add a professional email address and GitHub profile URL before publishing.</p>
+    </section>
+  </main>
+  <footer>Monisha BK · Professional Portfolio</footer>
+</body>
+</html>
